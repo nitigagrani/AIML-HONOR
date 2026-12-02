@@ -1,0 +1,20 @@
+source,target,relation
+doc:ai_governance,entity:Acme Analytics [ORG],MENTIONS
+doc:ai_governance,entity:AI Governance Board [ORG],MENTIONS
+doc:ai_governance,entity:High [ORG],MENTIONS
+doc:ai_governance,entity:AI [ACRONYM],MENTIONS
+doc:ai_governance,entity:2024 [YEAR],MENTIONS
+doc:security,entity:The Security Operations [ORG],MENTIONS
+doc:security,entity:ISO [ORG],MENTIONS
+doc:security,entity:ISO [ACRONYM],MENTIONS
+entity:The Security Operations [ORG],doc:incident,MENTIONS
+doc:data_platform,entity:The Data Engineering [ORG],MENTIONS
+doc:data_platform,entity:Spark [ORG],MENTIONS
+doc:data_platform,entity:Delta [ORG],MENTIONS
+doc:data_platform,entity:Data [ORG],MENTIONS
+doc:hr_learning,entity:Human Resources [ORG],MENTIONS
+doc:hr_learning,entity:Employees [ORG],MENTIONS
+doc:hr_learning,entity:Python [ORG],MENTIONS
+doc:hr_learning,entity:2025 [YEAR],MENTIONS
+doc:privacy,entity:The Privacy Office [ORG],MENTIONS
+doc:privacy,entity:Personal [ORG],MENTIONS

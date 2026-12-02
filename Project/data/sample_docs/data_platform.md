@@ -1,0 +1,1 @@
+# Data Platform\nThe Data Engineering group operates Spark, Delta tables, metadata catalogues, lineage tracking, and data quality checks.

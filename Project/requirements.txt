@@ -1,0 +1,13 @@
+streamlit>=1.35
+pandas>=2.1,<3.0
+numpy>=1.26
+scikit-learn>=1.4
+statsmodels>=0.14
+patsy>=0.5
+numba>=0.59
+h5py>=3.10
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+networkx>=3.2
+joblib>=1.3

@@ -1,0 +1,19 @@
+entity,mentions,documents
+2024 [YEAR],1,1
+2025 [YEAR],1,1
+AI Governance Board [ORG],1,1
+AI [ACRONYM],1,1
+Acme Analytics [ORG],1,1
+Data [ORG],1,1
+Delta [ORG],1,1
+Employees [ORG],1,1
+High [ORG],1,1
+Human Resources [ORG],1,1
+ISO [ACRONYM],1,1
+ISO [ORG],1,1
+Personal [ORG],1,1
+Python [ORG],1,1
+Spark [ORG],1,1
+The Data Engineering [ORG],1,1
+The Privacy Office [ORG],1,1
+The Security Operations [ORG],2,2

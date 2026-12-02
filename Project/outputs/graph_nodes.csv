@@ -1,0 +1,25 @@
+node,kind,label
+doc:ai_governance,document,AI Governance Policy
+entity:Acme Analytics [ORG],entity,Acme Analytics [ORG]
+entity:AI Governance Board [ORG],entity,AI Governance Board [ORG]
+entity:High [ORG],entity,High [ORG]
+entity:AI [ACRONYM],entity,AI [ACRONYM]
+entity:2024 [YEAR],entity,2024 [YEAR]
+doc:security,document,Enterprise Security Standard
+entity:The Security Operations [ORG],entity,The Security Operations [ORG]
+entity:ISO [ORG],entity,ISO [ORG]
+entity:ISO [ACRONYM],entity,ISO [ACRONYM]
+doc:data_platform,document,Data Platform Architecture
+entity:The Data Engineering [ORG],entity,The Data Engineering [ORG]
+entity:Spark [ORG],entity,Spark [ORG]
+entity:Delta [ORG],entity,Delta [ORG]
+entity:Data [ORG],entity,Data [ORG]
+doc:hr_learning,document,Employee Learning Program
+entity:Human Resources [ORG],entity,Human Resources [ORG]
+entity:Employees [ORG],entity,Employees [ORG]
+entity:Python [ORG],entity,Python [ORG]
+entity:2025 [YEAR],entity,2025 [YEAR]
+doc:privacy,document,Data Privacy Procedure
+entity:The Privacy Office [ORG],entity,The Privacy Office [ORG]
+entity:Personal [ORG],entity,Personal [ORG]
+doc:incident,document,Incident Response Playbook

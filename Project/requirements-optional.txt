@@ -1,0 +1,5 @@
+pyspark>=3.5
+torch>=2.2
+transformers>=4.40
+sentence-transformers>=3.0
+fastai>=2.7

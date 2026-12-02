@@ -1,0 +1,27 @@
+entity_a,entity_b,weight
+2024 [YEAR],AI Governance Board [ORG],1
+2024 [YEAR],AI [ACRONYM],1
+2024 [YEAR],Acme Analytics [ORG],1
+2024 [YEAR],High [ORG],1
+2025 [YEAR],Employees [ORG],1
+2025 [YEAR],Human Resources [ORG],1
+2025 [YEAR],Python [ORG],1
+AI Governance Board [ORG],AI [ACRONYM],1
+AI Governance Board [ORG],Acme Analytics [ORG],1
+AI Governance Board [ORG],High [ORG],1
+AI [ACRONYM],Acme Analytics [ORG],1
+AI [ACRONYM],High [ORG],1
+Acme Analytics [ORG],High [ORG],1
+Data [ORG],Delta [ORG],1
+Data [ORG],Spark [ORG],1
+Data [ORG],The Data Engineering [ORG],1
+Delta [ORG],Spark [ORG],1
+Delta [ORG],The Data Engineering [ORG],1
+Employees [ORG],Human Resources [ORG],1
+Employees [ORG],Python [ORG],1
+Human Resources [ORG],Python [ORG],1
+ISO [ACRONYM],ISO [ORG],1
+ISO [ACRONYM],The Security Operations [ORG],1
+ISO [ORG],The Security Operations [ORG],1
+Personal [ORG],The Privacy Office [ORG],1
+Spark [ORG],The Data Engineering [ORG],1
